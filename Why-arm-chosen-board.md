@@ -1,0 +1,1 @@
+Why arm was the chosen board?
