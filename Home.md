@@ -24,5 +24,5 @@ In the realm of RPGs, mechanics play a crucial role in shaping the gameplay expe
 
 ## Compatibility with RPi3+ and Apple M1+
 
-RingsCE and the 5d6 mechanism are designed to be compatible with a wide range of hardware platforms, including the Raspberry Pi 3+ (RPi3+) and Apple M1+. Whether you're exploring dungeons on a compact RPi3+ setup or immersing yourself in epic adventures on an Apple M1+ powered device, RingSCE and the 5d6 mechanism promise to deliver engaging and memorable gaming experiences.
+RingsCE and the 5d6 mechanism are designed to be compatible with a wide range of hardware platforms, including the Raspberry Pi 3+ (RPi3+) and Apple M1+. Whether you're exploring dungeons on a compact RPi3+ setup or immersing yourself in epic adventures on an Apple M1+ powered device, RingsCE and the 5d6 mechanism promise to deliver engaging and memorable gaming experiences.
 
