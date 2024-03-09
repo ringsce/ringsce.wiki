@@ -1,15 +1,15 @@
 ****Welcome to the ringsce wiki!
 
-# Introduction to RingSCE and the 5d6 Mechanism for RPG Games
+# Introduction to RingsCE and the 5d6 Mechanism for RPG Games
 
-## RingSCE Open Source Software
+## RingsCE Open Source Software
 
 RingsCE is an innovative open-source software designed to enhance the gaming experience, particularly in the realm of Role-Playing Games (RPGs). Developed with the collaborative efforts of a dedicated community of developers, RingsCE is tailored to cater to the needs of both players and game developers alike.
 
 ### Key Features of RingsCE:
 
 - **Customizability**: RingsCE offers a high degree of customization, allowing developers to tailor gameplay mechanics and features to suit their specific needs.
-- **Modularity**: With a modular design approach, RingSCE promotes flexibility and scalability, enabling seamless integration of additional functionalities and expansions.
+- **Modularity**: With a modular design approach, RingsCE promotes flexibility and scalability, enabling seamless integration of additional functionalities and expansions.
 - **Community-Driven Development**: The vibrant community surrounding RingsCE contributes to its continuous improvement and evolution, fostering a collaborative environment for innovation.
 
 ## The 5d6 Mechanism for RPG and RPG Digital Games
