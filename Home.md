@@ -1,6 +1,4 @@
-Welcome to the ringsce wiki!
-
-Sure, here's a Markdown introduction to RingSCE, an open-source software, and the 5d6 mechanism for RPG (Role-Playing Games) and RPG digital games:
+****Welcome to the ringsce wiki!
 
 # Introduction to RingSCE and the 5d6 Mechanism for RPG Games
 
