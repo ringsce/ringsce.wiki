@@ -44,16 +44,17 @@ hdiutil mount ~/crosstool.dmg
 mkdir -p ~/crosstool
 ln -s /Volumes/cross-build ~/crosstool.dmg
 
-# clone repository
-cd ~/crosstool
-git clone https://github.com/crosstool-ng/crosstool-ng.git
-cd crosstool-ng
-git submodule update --init
+# clone repository not working for now, pics soon.
+#cd ~/crosstool
+#git clone https://github.com/crosstool-ng/crosstool-ng.git
+#cd crosstool-ng
+#git submodule update --init
 ulimit -n 1024
-./bootstrap && ./configure --enable-local && make
+#./bootstrap && ./configure --enable-local && make
 
 #config toolchain
-ct-ng arm-cortex_a15-linux-gnueabihf
+#ct-ng arm-cortex_a15-linux-gnueabihf
+ct-ng armv8-rpi3-linux-gnueabihf
 ct-ng build
 ```
 
