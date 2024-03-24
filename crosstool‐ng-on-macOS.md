@@ -54,7 +54,7 @@ git submodule update --init
 #config toolchain
 ct-ng arm-cortex_a15-linux-gnueabihf
 ct-ng build
-
+```
 
 This Markdown document now includes detailed instructions for installing, configuring, and using Crosstool-NG on macOS, along with additional tips and suggestions for setting up the environment.
 Being tested.
