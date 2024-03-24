@@ -1,5 +1,3 @@
-****Welcome to the ringsce wiki!
-
 # Introduction to RingsCE and the 5d6 Mechanism for RPG Games
 
 ## RingsCE Open Source Software
