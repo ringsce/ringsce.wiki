@@ -49,6 +49,7 @@ cd ~/crosstool
 git clone https://github.com/crosstool-ng/crosstool-ng.git
 cd crosstool-ng
 git submodule update --init
+ulimit -n 1024
 ./bootstrap && ./configure --enable-local && make
 
 #config toolchain
