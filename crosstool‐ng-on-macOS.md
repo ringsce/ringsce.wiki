@@ -45,7 +45,7 @@ mkdir -p ~/crosstool
 ln -s /Volumes/cross-build ~/crosstool.dmg
 
 # clone repository
-cd ~/ctgn-volume
+cd ~/crosstool
 git clone https://github.com/crosstool-ng/crosstool-ng.git
 cd crosstool-ng
 git submodule update --init
