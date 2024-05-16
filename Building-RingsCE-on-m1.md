@@ -26,8 +26,15 @@
 
 1. **Clone the Repository**:
    ```bash
-   git clone https://github.com/your-repo/ekron-realms-fps.git
-   cd ekron-realms-fps
+   git clone https://github.com/ringsce/ringsce.git
+   cd ringsce
+git clone https://github.com/ringsce/ekron-realms.git
+git clone https://github.com/ringsce/west.git
+git clone https://github.com/ringsce/ringsce-editor.git
+   
+   
+   
+
    ```
 
 2. **Open in Lazarus IDE**:
