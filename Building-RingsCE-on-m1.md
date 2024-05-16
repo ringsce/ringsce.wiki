@@ -28,8 +28,11 @@
    ```bash
    git clone https://github.com/ringsce/ringsce.git
    cd ringsce
+```
 git clone https://github.com/ringsce/ekron-realms.git
+```
 git clone https://github.com/ringsce/west.git
+```
 git clone https://github.com/ringsce/ringsce-editor.git
    
    
